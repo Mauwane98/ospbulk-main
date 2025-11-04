@@ -1,7 +1,7 @@
 <?php
 require_once 'includes/header.php';
 require_once 'config/db.php';
-require_once 'admin/includes/functions.php';
+require_once 'includes/functions.php';
 
 // Fetch partners if needed, but for now, we'll use a static content approach
 // $stmt = $conn->prepare("SELECT id, name, description, logo_url FROM partnerships");
